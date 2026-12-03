@@ -1,0 +1,5 @@
+/config.json
+/source-backups/
+/st-chat-guard/
+/distribution/
+node_modules/
